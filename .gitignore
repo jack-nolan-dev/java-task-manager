@@ -1,0 +1,19 @@
+# Ignore class files
+*.class
+
+# Ignore MacOS system files
+.DS_Store
+
+# Ignore logs
+*.log
+
+# Ignore compiled JAR files
+*.jar
+
+# Ignore IntelliJ and Eclipse project files
+*.iml
+.idea/
+.vscode/
+target/
+bin/
+out/
